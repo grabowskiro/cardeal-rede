@@ -20,22 +20,6 @@ Implementar uma infraestrutura de rede para a empresa fictícia Cardeal Ltda., u
 - Ubuntu Desktop 26.04.1 LTS.
 - Wireshark.
 
-## Progresso
-
-- [x] Planejamento da infraestrutura.
-- [x] Criação das máquinas virtuais.
-- [x] Configuração dos adaptadores de rede.
-- [x] Teste de conexão externa do Gateway.
-- [ ] Configuração dos endereços IP.
-- [ ] Configuração do Gateway.
-- [ ] Configuração do DHCP.
-- [ ] Configuração do DNS.
-- [ ] Configuração do servidor Web.
-- [ ] Configuração do compartilhamento de arquivos.
-- [ ] Configuração do servidor de e-mail.
-- [ ] Capturas com Wireshark.
-- [ ] Relatório final.
-
-## Organização
+## Conteúdo
 
 O repositório contém os arquivos de configuração, scripts, capturas de rede, imagens e documentação produzidos durante o desenvolvimento do projeto.
