@@ -1,0 +1,15 @@
+$TTL 86400
+
+@ IN 	SOA ns.cardeal.local. admin.cardeal.local. (
+	2026121101
+	3600
+	1800
+	604800
+	86400
+)
+
+@ IN NS ns.cardeal.local.
+
+1 IN PTR gateway.cardeal.local.
+10 IN PTR ns.cardeal.local.
+20 IN PTR mail.cardeal.local.	
